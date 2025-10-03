@@ -1,31 +1,39 @@
-What is your primary development environment?
+# FAQ
 
-[Zed[https://zed.dev/]]. It combines Helix's keymap with a lightweight IDE.
+### What is your primary development environment?
 
-Why choose Helix over Neovim?
+[Zed](https://zed.dev/). It combines Helix’s keymap with the features of a lightweight IDE.
 
-It was a personal preference. Rather than dawning a large amount of plugins and looking for the correct ones,
-Helix offers much of what you need out of the box. The documentation is great, and if you've used Neovim for
-quite some time, the learning curve will be gentle. I also enjoy the revamped keymap, alongside other features.
-Once Helix becomes refined, I'll consider making the switch.
+---
 
-What is your primary package manager?
+### Why choose Helix over Neovim?
 
-Homebrew. It's my sole package manager. check the proved Brewfile[] to
-see what pacakges I have installed. Search a packages's contents using either the CLI tool or visit [Brew[Brew.sh]]
+It’s a personal preference. Rather than installing a large number of plugins and hunting for the right ones, Helix offers many features out of the box. The documentation is excellent, and if you're already familiar with Neovim, the learning curve is gentle. I also enjoy the redesigned keymap and other built-in features. Once Helix becomes more refined, I’ll consider making the full switch.
 
-Linux Distribution?
+---
 
-Soon! I'll have an Arch Linux rice when I gather the funds for parts.
+### What is your primary package manager?
 
-Your config is missing tooling, why is that?
+[Homebrew](https://brew.sh). It’s the only package manager I use. Check the provided `Brewfile` to see what packages I’ve installed. You can search for a package's contents using the CLI or visit the [Brew website](https://brew.sh).
 
-This is a clean install. As such, I've been keeping things to a minimum. It's also my personal machine,
-so I like to compartamentalize.
+---
 
-How often will these configs update?
+### Linux distribution?
 
-To be candid, whenever I feel like it. But if I were to give you a a range, I'd say quarterly.
+Soon! I’ll be setting up an Arch Linux rice once I’ve gathered the funds for parts.
 
-Thanks for reading, It means a lot, whether you find this config useful or not, I wish you nothing but
-the best.
+---
+
+### Your config is missing tooling. Why?
+
+This is a clean install. I'm intentionally keeping things minimal. Since this is my personal machine, I prefer to compartmentalize and add only what I truly need.
+
+---
+
+### How often will these configs be updated?
+
+To be candid—whenever I feel like it. That said, if I had to give a rough estimate, I’d say quarterly.
+
+---
+
+Thanks for reading. Whether or not you find this config useful, I genuinely appreciate your time and wish you nothing but the best.
