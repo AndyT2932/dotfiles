@@ -1,0 +1,65 @@
+[language-server.zls]
+command = "zls"
+
+[[language]]
+name = "zig"
+
+[language-server.rust-analyzer]
+command = "rust-analyzer"
+
+[[language]]
+name = "rust"
+
+[[language]]
+name = "toml"
+
+[language-server.taplo]
+command = "taplo"
+
+[[language]]
+name = "lua"
+
+[language-server.lua-langauge-server]
+command = "lua-language-server"
+
+[[language]]
+name = "python"
+
+[language-server.ruff]
+command = "ruff"
+
+[[language]]
+name = "typescript"
+
+[language-server.typescript-language-server]
+command = "typescript-language-server"
+
+[[language]]
+name = "json"
+
+[language-server.vscode-json-language-server]
+command = "vscode-json-language-server"
+
+[[language]]
+name = "html"
+
+[language-server.vscode-html-language-server]
+command = "vscode-html-language-server"
+
+[[language]]
+name = "css"
+
+[language-server.vscode-css-language-server]
+command = "vscode-css-language-server"
+
+[language.debugger]
+name = "lldb-vscode"
+transport = "stdio"
+command = "lldb-vscode"
+
+[[language.debugger.templates]]
+name = "binary"
+request = "launch"
+completion = [ { name = "binary", completion = "filename" } ]
+args = { program = "{0}"}
+

@@ -1,0 +1,60 @@
+// documentation: https://zed.dev/docs/configuring-zed
+//
+// To see all of Zed's default settings without changing your
+// custom settings, run `zed: open default settings` from the
+// command palette (cmd-shift-p / ctrl-shift-p)
+{
+  "collaboration_panel": {
+    "dock": "right"
+  },
+  "icon_theme": "Zed (Default)",
+  "features": {
+    "edit_prediction_provider": "copilot"
+  },
+  "terminal": {
+    "font_family": "JetBrainsMono Nerd Font Mono",
+    "font_size": 13,
+    // Terminal line height: comfortable (1.618), standard(1.3) or `{ "custom": 2 }`
+    "line_height": "standard"
+  },
+
+  "agent": {
+    "profiles": {
+      "test": {
+        "name": "test",
+        "tools": {},
+        "enable_all_context_servers": false,
+        "context_servers": {}
+      }
+    },
+    "default_profile": "write",
+    "default_model": {
+      "provider": "copilot_chat",
+      "model": "gpt-4.1"
+    }
+  },
+  "base_keymap": "SublimeText",
+  "helix_mode": true,
+  "ui_font_size": 16,
+  "buffer_font_size": 13,
+  "relative_line_numbers": true,
+  "buffer_font_family": "JetBrainsMono Nerd Font Mono",
+  "buffer_font_features": {
+    "calt": true
+  },
+
+  "show_whitespaces": "selection",
+  "whitespace_map": {
+    "space": "•",
+    "tab": "→"
+  },
+
+  "theme": {
+    "mode": "dark",
+    "light": "One Light",
+    "dark": "One Dark"
+  },
+
+  "cursor_blink": true,
+  "cursor_shape": null
+}

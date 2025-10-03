@@ -1,0 +1,8 @@
+/opt/homebrew/lib
+├── @github/copilot@0.0.333
+├── bun@1.2.16
+├── corepack@0.34.0
+├── npm@11.6.0
+├── pnpm@10.18.0
+└── typescript@5.8.3
+

@@ -1,0 +1,39 @@
+add_newline = false
+command_timeout = 800 # time in ms
+
+[character]
+success_symbol = '[ *](bold green)'
+error_symbol = "[ x](bold red)"
+vicmd_symbol = "[ V](bold green)"
+
+[git_status]
+disabled = false
+
+[git_commit]
+commit_hash_length = 7
+tag_disabled = false
+only_detached = false
+
+[battery]
+disabled = false
+# ~/.config/starship.toml
+
+[cpp]
+disabled = false
+format = 'via [$name $version]($style)'
+[python]
+disabled = true
+
+[cmake]
+disabled = true
+
+[directory]
+read_only = "(ROFS)"
+style = "#FE8019 bold"
+truncation_length = 3
+truncation_symbol = "…/"
+
+[git_metrics]
+disabled = false
+format = '([+$added]($added_style)) ([-$deleted]($deleted_style)) '
+

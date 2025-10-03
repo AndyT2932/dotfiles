@@ -1,0 +1,13 @@
+.DS_STORE
+
+
+# junk
+/qBittorrent
+/zed/debug.json
+/zed/prompts
+
+github-copilot # auth key
+gh/hosts.yml
+github-copilot
+gh/hosts.yml
+gh/hosts.yml
